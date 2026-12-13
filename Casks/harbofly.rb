@@ -2,8 +2,7 @@ cask "harbofly" do
   version "1.18.2"
   sha256 "34b7096a123a9061e0de6232d7340bf22b9cc5d5c163dde681a165a9e8941e7e"
 
-  url "https://github.com/carloshpdoc/Harbofly/releases/download/v#{version}/Harbofly.dmg",
-      verified: "github.com/carloshpdoc/Harbofly/"
+  url "https://github.com/carloshpdoc/Harbofly/releases/download/v#{version}/Harbofly.dmg"
   name "Harbofly"
   desc "Menu bar app that reclaims disk space from dev build artifacts and caches"
   homepage "https://harbofly.app/"
