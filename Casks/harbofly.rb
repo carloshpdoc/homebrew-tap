@@ -1,6 +1,6 @@
 cask "harbofly" do
-  version "2.1.0"
-  sha256 "654ab1b94e4728842d38d15c6ae4c9da3112bb524ebb3c927f2f50f20c6ad17e"
+  version "2.2.0"
+  sha256 "55d3b4bb6fd3d9ee193d971ea62b79a6c0d1ceb79e9ec3793ef2a0bb79c18b94"
 
   url "https://github.com/carloshpdoc/Harbofly/releases/download/v#{version}/Harbofly.dmg",
       verified: "github.com/carloshpdoc/Harbofly/"
